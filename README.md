@@ -22,5 +22,5 @@
 
 ---
 
-## 预览
+## 系统早期原型的预览
 https://www.bilibili.com/video/BV1me411h7qQ/?share_source=copy_web&vd_source=2c88b3d3d043421a677cf68ca9594713
