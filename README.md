@@ -1,4 +1,4 @@
-<h1 align="center">MewBook</h1>
+<h1 align="center">MewACG</h1>
 <div align="center">
     <h3>一个基于前端框架Vue3和后端框架Koa的数字资源管理系统</h3>
 </div>
